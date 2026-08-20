@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- USB 设备过滤器：匹配常见的 fastboot 设备 -->
+<resources>
+    <!-- Google Nexus/Pixel fastboot -->
+    <usb-device vendor-id="6353" product-id="20192" /> <!-- 0x18d1:0x4ee0 -->
+    <usb-device vendor-id="6353" product-id="20194" /> <!-- 0x18d1:0x4ee2 -->
+    <usb-device vendor-id="6353" product-id="20196" /> <!-- 0x18d1:0x4ee4 -->
+    <usb-device vendor-id="6353" product-id="20198" /> <!-- 0x18d1:0x4ee6 -->
+    <usb-device vendor-id="6353" product-id="20200" /> <!-- 0x18d1:0x4ee8 -->
+    <usb-device vendor-id="6353" product-id="20202" /> <!-- 0x18d1:0x4eea -->
+    <usb-device vendor-id="6353" product-id="20204" /> <!-- 0x18d1:0x4eec -->
+    <usb-device vendor-id="6353" product-id="20206" /> <!-- 0x18d1:0x4eee -->
+    <usb-device vendor-id="6353" product-id="53261" /> <!-- 0x18d1:0xd00d -->
+    <usb-device vendor-id="6353" product-id="11520" /> <!-- 0x18d1:0x2d00 -->
+    <!-- HTC fastboot -->
+    <usb-device vendor-id="2996" product-id="4095" />  <!-- 0x0bb4:0x0fff -->
+    <!-- Huawei fastboot -->
+    <usb-device vendor-id="4817" product-id="4222" />  <!-- 0x12d1:0x107e -->
+    <usb-device vendor-id="4817" product-id="4183" />  <!-- 0x12d1:0x1057 -->
+    <!-- Sony fastboot -->
+    <usb-device vendor-id="4046" product-id="3550" />  <!-- 0x0fce:0x0dde -->
+    <usb-device vendor-id="4046" product-id="3582" />  <!-- 0x0fce:0x0dfe -->
+    <!-- LG fastboot -->
+    <usb-device vendor-id="1161" product-id="49153" /> <!-- 0x0489:0xc001 -->
+    <usb-device vendor-id="4100" product-id="24998" /> <!-- 0x1004:0x61a6 -->
+    <!-- Motorola fastboot -->
+    <usb-device vendor-id="8888" product-id="11904" /> <!-- 0x22b8:0x2e80 -->
+    <usb-device vendor-id="8888" product-id="11906" /> <!-- 0x22b8:0x2e82 -->
+    <!-- NVIDIA fastboot -->
+    <usb-device vendor-id="2389" product-id="28698" /> <!-- 0x0955:0x701a -->
+    <usb-device vendor-id="2389" product-id="46080" /> <!-- 0x0955:0xb400 -->
+    <!-- Lenovo fastboot -->
+    <usb-device vendor-id="6895" product-id="29984" /> <!-- 0x17ef:0x7520 -->
+    <!-- Asus fastboot -->
+    <usb-device vendor-id="2821" product-id="19712" /> <!-- 0x0b05:0x4d00 -->
+    <!-- OnePlus fastboot -->
+    <usb-device vendor-id="10864" product-id="36870" /> <!-- 0x2a70:0x9006 -->
+    <usb-device vendor-id="10864" product-id="61443" /> <!-- 0x2a70:0xf003 -->
+    <!-- Qualcomm fastboot -->
+    <usb-device vendor-id="1478" product-id="36870" />  <!-- 0x05c6:0x9006 -->
+    <usb-device vendor-id="1478" product-id="36872" />  <!-- 0x05c6:0x9008 -->
+    <!-- 通用 vendor specific class 匹配 -->
+    <usb-device class="255" subclass="66" protocol="3" />
+</resources>
